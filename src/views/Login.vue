@@ -5,7 +5,7 @@ import { useRouter } from 'vue-router'
 const router = useRouter()
 const password = ref('')
 const error = ref(false)
-const API_URL = 'https://taqueria-backend.onrender.com'
+const API_URL = 'https://taqueria-backend-pay3.onrender.com'
 
 const handleLogin = async () => {
   try {

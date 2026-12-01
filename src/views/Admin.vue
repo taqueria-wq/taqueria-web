@@ -3,7 +3,7 @@ import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 
 const router = useRouter()
-const API_URL = 'https://taqueria-backend.onrender.com' 
+const API_URL = 'https://taqueria-backend-pay3.onrender.com' 
 const activeTab = ref('productos') 
 
 const isSaving = ref(false)

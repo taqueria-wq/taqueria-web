@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 
-const API_URL = 'https://taqueria-backend.onrender.com'
+const API_URL = 'https://taqueria-backend-pay3.onrender.com'
 const categorias = ref([])
 const menuItems = ref([])
 const config = ref({})
